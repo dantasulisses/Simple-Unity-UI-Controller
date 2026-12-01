@@ -12,7 +12,9 @@ using InfoBox = UnityEngine.TooltipAttribute;
 
 namespace Uli.UI
 {
+#if ODIN_INSPECTOR
     [TypeInfoBox("This UIPage should be used pointing to a 'UIPage' addressable, so the page can be dinamically loaded and still work in conjunction with the UIController")]
+#endif
     public class UIAddressablePage : UIBasePage
     {
         private const float DELAY_TO_RELEASE = 1;
